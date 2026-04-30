@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Widget</title>
+    <style>
+        :root {
+            --page-bg-light: #ffffff;
+            --page-bg-dark: #191919;
+
+            --widget-bg-light: #fce7f3;   /* light pink */
+            --widget-bg-dark: #fce7f3;    /* keep widget pink */
+
+            --text-pink-dark: #ad1a72;    /* dark Notion-like pink */
+            --subtext-pink-dark: #8f165f;
+            --border-pink: #f5b8d6;
+        }
+
+        @media (prefers-color-scheme: light) {
+            body {
+                background-color: var(--page-bg-light);
+            }
+            .widget-container {
+                background-color: var(--widget-bg-light);
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: var(--page-bg-dark);
+            }
+            .widget-container {
+                background-color: var(--widget-bg-dark);
+            }
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .widget-container {
+            text-align: center;
+            padding: 20px;
+            border: 1px solid var(--border-pink);
+            border-radius: 10px;
+            width: 100%;
+            max-width: 300px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .title {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--subtext-pink-dark);
+            margin-bottom: 10px;
+        }
+
+        .welcome {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 0 8px 0;
+            color: var(--text-pink-dark);
+        }
+
+        .message {
+            font-size: 14px;
+            color: var(--text-pink-dark);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="widget-container">
+        <div class="title">Welcome</div>
+        <div class="welcome">Hello, beautiful ✿</div>
+        <div class="message">Wishing you a calm and lovely day.</div>
+    </div>
+
+</body>
+</html>
